@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "koncerty/2026-12-14-salvator.md",
+                "file": "koncerty/2026-12-20-lysa.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-14-salvator"
+              "title": "2026-12-20-lysa"
             }
           }
         ]
@@ -192,13 +192,14 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "02012ba5e09c9702",
+  "active": "1d7006002db82940",
   "lastOpenFiles": [
+    "koncerty/2026-12-14-salvator.md",
+    "koncerty/2026-12-20-lysa.md",
     "aktuality/images/hledame-hluboke-tony.webp",
     "aktuality/images",
     "aktuality/2018-06-25-hledame-hluboke-tony.md",
     "koncerty/2026-03-30-salvator.md",
-    "koncerty/2026-12-14-salvator.md",
     "koncerty/2026-06-02-profesni-dum.md",
     "koncerty/pdf/2026-12-14-salvator.pdf",
     "koncerty/2025-12-15-salvator.md",
